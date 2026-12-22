@@ -1,4 +1,4 @@
-# Practical 01 - Basic Linux Commands
+# NSECIT401P – Practical 01: Linux File Permissions and Process Management
 
 **Course:** `NSECIT401P`  
 **Environment:** Ubuntu Linux (`x86_64`)
