@@ -1,4 +1,4 @@
-# NSECIT401P – Practical 01: Linux File Permissions and Process Management
+# Practical 01 - Basic Linux Commands
 
 **Course:** `NSECIT401P`  
 **Environment:** Ubuntu Linux (`x86_64`)
@@ -64,3 +64,22 @@ root@ubuntu:~$ cd ..
 | `mv` | Rename or move a file |
 | `rm` | Delete a file |
 
+## Discussion Questions
+
+1. **What is the difference between `ls`, `ls -l`, and `ls -la`?**  
+   `ls` lists only visible files and directories. `ls -l` displays them in a long listing format showing permissions, owner, group, size, and modification time. `ls -la` combines long format with hidden files (dotfiles starting with `.`, such as `.bashrc` and `.ssh`).
+
+2. **Why is the `-p` flag useful with `mkdir`?**  
+   `mkdir -p` creates any missing parent directories automatically (e.g., creating `NSECIT401P` and `Practical01` together) and does not throw an error if the directory already exists.
+
+3. **How does `>` differ from `>>` when used with `echo`?**  
+   The `>` operator overwrites the entire contents of the target file, whereas `>>` appends new text to the end of the file without deleting existing data.
+
+4. **Why is `mv` used for both moving and renaming files in Linux?**  
+   In Linux, renaming a file is treated as moving it to the same directory under a new filename, so `mv introduction_backup.txt copy_of_introduction.txt` updates the file's name without duplicating its data on disk.
+
+5. **What does the `l` at the beginning of `lrwxrwxrwx` in `ls -la` output indicate?**  
+   The leading `l` indicates a symbolic link (shortcut). In this session, `filesystem -> /` is a symlink pointing to the root directory `/`.
+
+## Conclusion
+In this practical, essential Linux commands were successfully executed on an Ubuntu environment to inspect system details (`pwd`, `whoami`, `uname -a`), navigate the directory structure (`cd`, `ls`, `mkdir -p`), and perform core file operations (`touch`, `echo`, `cat`, `cp`, `mv`, and `rm`). Mastering these commands provides a strong foundation for working efficiently in the Linux terminal and writing shell scripts.
