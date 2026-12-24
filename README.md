@@ -63,3 +63,33 @@ root@ubuntu:~$ cd ..
 | `cp` | Copy a file |
 | `mv` | Rename or move a file |
 | `rm` | Delete a file |
+
+## Conclusion
+Successfully explored the Linux terminal, checked system and user information, navigated the filesystem, and performed core file and directory operations (mkdir, cd, touch, echo, cat, cp, mv, rm) inside a dedicated practice directory.
+
+CO Mapping Justification:
+
+CO1: Addressed by explaining and using the Linux shell environment and basic command-line utilities to interact with a Unix-based operating system.
+## Pre-Lab / Observation Questions
+Q1. What is a shell? How is it different from the Linux kernel?
+A shell (e.g., Bash) is a command-line interpreter that takes commands from the user, interprets them, and sends requests to the operating system.
+The kernel is the core of the OS that directly manages hardware resources (CPU, memory, storage), processes, and filesystems.
+The shell provides the user interface layer, while the kernel runs underneath and actually performs the system operations.
+Q2. What is the purpose of the pwd command?
+pwd (Print Working Directory) displays the full absolute path of the directory you are currently working in (e.g., /home/muntazir).
+
+Q3. Differentiate between an absolute path and a relative path.
+Absolute path: Starts from the root directory (/) and identifies the exact location regardless of your current directory (e.g., /home/muntazir/NSECIT401P/Practical01/introduction.txt).
+Relative path: Starts from the current working directory and depends on where you are located (e.g., Practical01/introduction.txt or ..).
+Q4. What is the use of the ls -l command?
+ls -l displays directory contents in long (detailed) format, including file type and permissions, link count, owner, group, file size in bytes, last modified timestamp, and filename.
+
+## Post-Lab Questions
+Q1. Which command displays hidden files?
+ls -a displays all files including hidden files (dotfiles beginning with ., such as .bashrc and .profile). Use ls -la to view hidden files with full details.
+
+Q2. What is the difference between cp and mv?
+cp (copy): Creates a duplicate copy of a file or directory while keeping the original intact.
+mv (move/rename): Moves a file or directory to a new location or renames it, so the original path no longer exists.
+Q3. Why should students practise file deletion only inside a dedicated directory?
+Because rm deletes files permanently without moving them to a Recycle Bin or Trash. Practising inside a dedicated directory prevents accidental loss of important personal or system files.
